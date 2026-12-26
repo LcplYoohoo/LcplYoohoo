@@ -1,10 +1,12 @@
-### Hi, I'm Cory
+<p align="center">
+  <a href="https://github.com/LcplYoohoo/claude-skills"><img src="assets/banner.png" alt="Cory. AI-agent systems, built with Claude Code. Veteran. Self-taught trader." width="100%"></a>
+</p>
 
-Veteran. Self-taught trader. I build AI-agent systems with [Claude Code](https://claude.com/claude-code) and publish the parts that are useful to other people.
+I build AI-agent systems with [Claude Code](https://claude.com/claude-code) and publish the parts that are useful to other people.
 
-#### What's here
+## Open source
 
-**[claude-skills](https://github.com/LcplYoohoo/claude-skills)**: fourteen Claude Code skills I use daily, cleaned up so they run on someone else's machine. MIT.
+**[claude-skills](https://github.com/LcplYoohoo/claude-skills)** is fourteen Claude Code skills I use daily, cleaned up so they run on someone else's machine. MIT licensed. Nothing in it installs anything, phones home or runs at load time.
 
 | Start with | What it does |
 |---|---|
@@ -14,11 +16,23 @@ Veteran. Self-taught trader. I build AI-agent systems with [Claude Code](https:/
 | [`ship-check`](https://github.com/LcplYoohoo/claude-skills/tree/main/skills/ship-check) | Browser support, contrast, landmarks and reduced motion, checked before a page ships |
 | [`claude-desktop-windows-triage`](https://github.com/LcplYoohoo/claude-skills/tree/main/skills/claude-desktop-windows-triage) | Why Claude Desktop on Windows died or relaunched, from its own logs |
 
-Several of them stand on other people's work. Each one is [credited by name](https://github.com/LcplYoohoo/claude-skills#credits), with a link and the licence.
+[All fourteen](https://github.com/LcplYoohoo/claude-skills#skills) are listed in the repo. Several stand on other people's work, and each of those is [credited by name](https://github.com/LcplYoohoo/claude-skills#credits) with a link and the licence.
 
-#### What I'm building
+## What I'm building
 
-- **[buildmybox.app](https://buildmybox.app)**: a subwoofer enclosure designer for car audio.
-- **A risk-managed trading desk** for my own account. Private, and nothing I publish is trading advice.
+| Project | What it is | Status |
+|---|---|---|
+| [buildmybox.app](https://buildmybox.app) | A subwoofer enclosure designer for car audio: box math, vehicle fitment and a cut sheet | Live |
+| A risk-managed trading desk | Agents that work a tested strategy for my own account, under hard limits they cannot change | Private |
 
-Found a problem in a skill, or something of yours without proper credit? [Open an issue](https://github.com/LcplYoohoo/claude-skills/issues).
+Nothing I publish is trading or financial advice.
+
+## How I work
+
+- Every claim gets checked against its source before it is written down, and what could not be checked is said plainly.
+- Third-party code is audited as data before it runs here.
+- The simplest thing that already works beats a new dependency.
+
+## Get in touch
+
+Found a problem in a skill, or something of yours without proper credit? [Open an issue](https://github.com/LcplYoohoo/claude-skills/issues/new/choose). Security problems go through [private reporting](https://github.com/LcplYoohoo/claude-skills/security/policy).
