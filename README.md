@@ -2,7 +2,7 @@
   <a href="https://github.com/LcplYoohoo/claude-skills"><img src="assets/banner.png" alt="Cory. AI-agent systems, built with Claude Code. Veteran. Self-taught trader." width="100%"></a>
 </p>
 
-I build AI-agent systems with [Claude Code](https://claude.com/claude-code) and publish the parts that are useful to other people.
+I build AI-agent systems with [Claude Code](https://claude.com/claude-code) and [Codex](#codex-skills). I publish the parts that are useful to other people.
 
 ## Open source
 
@@ -17,6 +17,19 @@ I build AI-agent systems with [Claude Code](https://claude.com/claude-code) and 
 | [`claude-desktop-windows-triage`](https://github.com/LcplYoohoo/claude-skills/tree/main/skills/claude-desktop-windows-triage) | Why Claude Desktop on Windows died or relaunched, from its own logs |
 
 [All fourteen](https://github.com/LcplYoohoo/claude-skills#skills) are listed in the repo. Several stand on other people's work, and each of those is [credited by name](https://github.com/LcplYoohoo/claude-skills#credits) with a link and the licence.
+
+## Codex skills
+
+I use Codex for a second pass on my work. One example is a cut sheet where every dimension looks right on its own, but rounding three parts separately makes the assembly too wide.
+
+| Skill | What it checks |
+|---|---|
+| [`unit-roundtrip`](https://github.com/LcplYoohoo/LcplYoohoo/tree/main/codex-skills/unit-roundtrip) | Toggle inches to millimeters and back, then see if the saved dimensions or fit changed |
+| [`render-fit-check`](https://github.com/LcplYoohoo/LcplYoohoo/tree/main/codex-skills/render-fit-check) | Trace an off-center hole from the math to the drawing and the printed plan |
+| [`dashboard-counts`](https://github.com/LcplYoohoo/LcplYoohoo/tree/main/codex-skills/dashboard-counts) | Reconcile a dashboard total with its source records, including retries and stale data |
+| [`action-scope`](https://github.com/LcplYoohoo/LcplYoohoo/tree/main/codex-skills/action-scope) | Check whether a form saves a skipped field or a bulk action ignores a filter |
+
+Each [skill folder](https://github.com/LcplYoohoo/LcplYoohoo/tree/main/codex-skills) contains a single `SKILL.md` you can read on GitHub.
 
 ## What I'm building
 
