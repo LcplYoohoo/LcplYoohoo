@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cutoff Replay"
+  short_description: "Catch future data leaking into historical results"
+  default_prompt: "Use $cutoff-replay for this task. Check whether later records change this historical result."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Privacy Canary"
+  short_description: "Find private fields leaking into generated exports"
+  default_prompt: "Use $privacy-canary for this task. Check a synthetic export for private data hidden outside the visible UI."

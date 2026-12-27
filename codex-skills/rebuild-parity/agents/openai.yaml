@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rebuild Parity"
+  short_description: "Verify changes survive generation and packaging"
+  default_prompt: "Use $rebuild-parity for this task. Check that this change survives a clean rebuild and reaches the actual viewer."

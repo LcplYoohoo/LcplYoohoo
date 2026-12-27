@@ -1,0 +1,4 @@
+interface:
+  display_name: "Test Delta"
+  short_description: "Compare failures and missing coverage across test runs"
+  default_prompt: "Use $test-delta for this task. Compare these baseline and candidate test outcomes and flag missing coverage."

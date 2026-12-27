@@ -1,0 +1,4 @@
+interface:
+  display_name: "Buyer Evidence"
+  short_description: "Distinguish purchasing evidence from product interest"
+  default_prompt: "Use $buyer-evidence for this task. Find the strongest evidence that someone pays for this job."

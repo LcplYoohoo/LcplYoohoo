@@ -20,7 +20,7 @@ I build AI-agent systems with [Claude Code](https://claude.com/claude-code) and 
 
 ## Codex skills
 
-I use Codex for a second pass on my work. One example is a cut sheet where every dimension looks right on its own, but rounding three parts separately makes the assembly too wide.
+I use these nine Codex skills for a second pass on my work. One example is a cut sheet where every dimension looks right on its own, but rounding three parts separately makes the assembly too wide.
 
 | Skill | What it checks |
 |---|---|
@@ -28,8 +28,13 @@ I use Codex for a second pass on my work. One example is a cut sheet where every
 | [`render-fit-check`](https://github.com/LcplYoohoo/LcplYoohoo/tree/main/codex-skills/render-fit-check) | Trace an off-center hole from the math to the drawing and the printed plan |
 | [`dashboard-counts`](https://github.com/LcplYoohoo/LcplYoohoo/tree/main/codex-skills/dashboard-counts) | Reconcile a dashboard total with its source records, including retries and stale data |
 | [`action-scope`](https://github.com/LcplYoohoo/LcplYoohoo/tree/main/codex-skills/action-scope) | Check whether a form saves a skipped field or a bulk action ignores a filter |
+| [`cutoff-replay`](https://github.com/LcplYoohoo/LcplYoohoo/tree/main/codex-skills/cutoff-replay) | Replay a historical result with later records added to see whether the future leaks into the past |
+| [`buyer-evidence`](https://github.com/LcplYoohoo/LcplYoohoo/tree/main/codex-skills/buyer-evidence) | Check whether buyers paid for the feature, a broader product or a related service |
+| [`rebuild-parity`](https://github.com/LcplYoohoo/LcplYoohoo/tree/main/codex-skills/rebuild-parity) | Follow a change through a rebuild and verify it reaches the page or package people open |
+| [`privacy-canary`](https://github.com/LcplYoohoo/LcplYoohoo/tree/main/codex-skills/privacy-canary) | Use synthetic markers to find private fields in exports, including hidden page data |
+| [`test-delta`](https://github.com/LcplYoohoo/LcplYoohoo/tree/main/codex-skills/test-delta) | Compare two test runs to spot new failures, missing tests and lost coverage |
 
-Each [skill folder](https://github.com/LcplYoohoo/LcplYoohoo/tree/main/codex-skills) contains a single `SKILL.md` you can read on GitHub.
+Each [skill folder](https://github.com/LcplYoohoo/LcplYoohoo/tree/main/codex-skills) has a `SKILL.md` you can read on GitHub. Privacy Canary and Test Delta also include optional Python scripts that use only the standard library.
 
 ## What I'm building
 
